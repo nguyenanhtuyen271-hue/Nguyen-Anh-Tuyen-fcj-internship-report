@@ -6,8 +6,6 @@ chapter: false
 pre: " <b> 1. </b> "
 ---
 
-Worklog gồm 12 tuần từ 21/09 đến 13/12/2026, dựa trên sổ nhật ký thực tập. Mỗi tuần có công việc, Daily Worklog từ thứ Hai đến thứ Bảy, kết quả và References; từng ngày có trích dẫn tài liệu.
-
 Thời gian thực tập theo hồ sơ: 21/09–21/12/2026. Khoảng 14–21/12 dành cho tổng kết và hoàn tất thủ tục, ngoài 12 tuần dưới đây.
 
 Tuần 10, 11 và 12 đã cập nhật nội dung công việc và tổng kết.

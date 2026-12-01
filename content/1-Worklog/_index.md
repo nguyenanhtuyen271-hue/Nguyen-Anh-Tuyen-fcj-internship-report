@@ -6,8 +6,6 @@ chapter: false
 pre: " <b> 1. </b> "
 ---
 
-This worklog follows the internship diary across 12 weeks, from 21 September to 13 December 2026. Every week includes work entries, a Monday-to-Saturday Daily Worklog, results and References. Each daily entry cites supporting material.
-
 The formal internship runs from 21 September to 21 December 2026. The period 14–21 December is reserved for closing activities and procedures, outside the 12 weeks below.
 
 Weeks 10, 11 and 12 include completed work and weekly summaries.
