@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 4. </b> "
 ---
 
-Trong quá trình học tập và thực tập, em đã tham gia 3 sự kiện dưới đây. Mỗi bài thu hoạch tổng hợp chủ đề của sự kiện, bài học rút ra và hướng áp dụng vào quá trình học AWS.
+Trong quá trình học tập và thực tập, em đã tham gia 4 sự kiện dưới đây. Mỗi bài thu hoạch tổng hợp chủ đề của sự kiện, bài học rút ra và hướng áp dụng vào quá trình học AWS.
 
 ### [Event 1: Buildrathon Kickoff: Code the Future with CMC Global]({{% relref "4-EventParticipated/4.1-Event1/_index.vi.md" %}})
 
@@ -33,3 +33,10 @@ Trong quá trình học tập và thực tập, em đã tham gia 3 sự kiện d
 * **Thông tin sự kiện:** [Luma](https://luma.com/pl0ubq8b).
 
 * **Tài liệu:** [Slide sự kiện](https://drive.google.com/file/d/1hSUXbc7oM8ifcoWfVR3ZRnO2D3Ecq1-2/view).
+
+### [Event 4: AWS Cloud Day and AI Day Hanoi – Watch Party Ho Chi Minh City]({{% relref "4-EventParticipated/4.4-Event4/_index.vi.md" %}})
+
+- **Thời gian:** 08:00 đến 17:00, thứ Ba, ngày 29/09/2026 (GMT+7).
+- **Địa điểm:** Tầng 26, Bitexco Financial Tower, 02 Hải Triều, TP. Hồ Chí Minh.
+- **Vai trò:** Người tham dự.
+- **Minh chứng:** Ảnh tham dự kèm thẻ sự kiện trong bài.

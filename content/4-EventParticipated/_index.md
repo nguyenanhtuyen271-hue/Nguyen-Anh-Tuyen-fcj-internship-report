@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 4. </b> "
 ---
 
-I attended the following three events during my learning and internship journey. Each report covers the event themes, personal takeaways, and possible applications to my AWS studies.
+I attended the following four events during my learning and internship journey. Each report covers the event themes, personal takeaways, and possible applications to my AWS studies.
 
 ### [Event 1: Buildrathon Kickoff: Code the Future with CMC Global]({{% relref "4-EventParticipated/4.1-Event1/_index.md" %}})
 
@@ -33,3 +33,10 @@ I attended the following three events during my learning and internship journey.
 * **Event page:** [Luma](https://luma.com/pl0ubq8b).
 
 * **Materials:** [Event slides](https://drive.google.com/file/d/1hSUXbc7oM8ifcoWfVR3ZRnO2D3Ecq1-2/view).
+
+### [Event 4: AWS Cloud Day and AI Day Hanoi – Watch Party Ho Chi Minh City]({{% relref "4-EventParticipated/4.4-Event4/_index.md" %}})
+
+- **Time:** 08:00 to 17:00, Tuesday, 29 September 2026 (GMT+7).
+- **Location:** Floor 26, Bitexco Financial Tower, 02 Hai Trieu, Ho Chi Minh City.
+- **Role:** Attendee.
+- **Evidence:** Attendance photo with the event badge in the report.
